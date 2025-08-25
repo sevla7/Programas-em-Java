@@ -1,45 +1,42 @@
 import java.util.Scanner;
-import java.text.DecimalFormat;
 
 public class Main {
+    // definição da função main, executada quabdo executa um programa
     public static void main(String[] args) {
+
+        char letra = 'A';
+        int idade = 24;
+        float nota = 6.5f;
+        boolean resposta = true;
+        String nome = "Miguel";
+        System.out.println("Letra: " + letra + " \nNota: " + nota +
+                " \nIdade: " + idade + "\nResposta: " + resposta);
+
         Scanner entrada = new Scanner(System.in);
-        System.out.println("Digite o nome do aluno: ");
-        String aluno = entrada.next();
-        System.out.println("Indique a nota 1: ");
+        System.out.println("Digite uma nota: ");
         float nota1 = entrada.nextFloat();
-        System.out.println("Informe a o peso da nota 1: ");
-        float peso1 = entrada.nextFloat();
-        System.out.println("Indique a nota 2: ");
+        System.out.println("Digite uma outra nota: ");
         float nota2 = entrada.nextFloat();
-        System.out.println("Informe a o peso da nota 2: ");
-        float peso2 = entrada.nextFloat();
-        System.out.println("Indique a nota 3: ");
-        float nota3 = entrada.nextFloat();
-        System.out.println("Informe a o peso da nota 3: ");
-        float peso3 = entrada.nextFloat();
+        System.out.println("Digite um nome: ");
+        String aluno = entrada.next();
 
-        float mediaPond = (nota1 * peso1 + nota2 * peso2 + nota3 * peso3) / (peso1 + peso2 + peso3);
-        String situacao;
-        float notaExame = 0;
+        float total = nota1 + nota2;
+        float media = total / 2;
+        System.out.println("A soma das notas é: " + total);
 
-        if (mediaPond >= 7f) {
-            situacao = "Aprovado";
-        } else if (mediaPond >= 4f && mediaPond < 7f) {
-            situacao = "Exame";
-            System.out.println("\n\nSituação do Aluno: : " + situacao);
-            // (mediaPond + notaexame) / 2 >= 5
-            notaExame = 10 - mediaPond;
-        } else {
-            situacao = "Reprovado";
-        }
 
-        System.out.println("\nBoletim: \nNome do Aluno: " + aluno + "\nMédia: " +
-                mediaPond + "\nSituação: " + situacao);
+        System.out.println("Digite seu nome: ");
+        String func = entrada.next();
 
-        if (situacao.equals("Exame")) {
-            System.out.println("Nota mínima no exame: " + notaExame);
-        }
+        System.out.println("Digite suas horas trabalhadas: ");
+        Float horas = entrada.nextFloat();
 
+        System.out.println("Digite o valor da hora: ");
+        Float valor = entrada.nextFloat();
+
+        float salario = valor * horas;
+
+        System.out.println("O funcionário " + func + " trabalhou " + horas +
+                " e receberá R$" + salario);
     }
 }
