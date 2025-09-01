@@ -1,7 +1,5 @@
 import java.util.Scanner;
-import java.text.DecimalFormat;
-
-public class Main {
+public class MédiaNotas {
     public static void main(String[] args) {
         Scanner entrada = new Scanner(System.in);
         System.out.println("Digite o nome do aluno: ");
